@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"","message":"%"}
+{"schemaVersion":1,"label":"","message":"N/A%"}
