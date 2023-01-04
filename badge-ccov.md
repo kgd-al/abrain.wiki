@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"","message":"99.5%","color":"hsl(59, 100%, 25%)","namedLogo":"c++"}
+{"schemaVersion":1,"label":" ","message":"100.0%","color":"hsl(60, 100%, 25%)","namedLogo":"c++"}
