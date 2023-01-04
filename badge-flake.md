@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"flake","message":"1","color":"hsl(120, 100%, 50%)"}
+{"schemaVersion":1,"label":"PEP8","message":""}
