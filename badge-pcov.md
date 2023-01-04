@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"","message":"88%","color":"hsl(52, 100%, 25%)","namedLogo":"python"}
+{"schemaVersion":1,"label":"","message":"edited - 88%","color":"hsl(52, 100%, 25%)","namedLogo":"python"}
