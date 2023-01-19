@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"macosx","message":"4/6","color":"important"}
+{"schemaVersion":1,"label":"macosx","message":"2/6","color":"important"}
