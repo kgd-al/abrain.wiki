@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"musllinux","message":"0/8","color":"red"}
+{"schemaVersion":1,"label":"musllinux","message":"4/8","color":"orange"}
