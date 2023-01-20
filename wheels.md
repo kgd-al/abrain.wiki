@@ -1,4 +1,5 @@
 # Build summary
+Generated on Fri Jan 20 15:35:31 UTC 2023
 | | macosx<br>(x86_64) | manylinux<br>(i686) | manylinux<br>(x86_64) | musllinux<br>(i686) | musllinux<br>(x86_64) | win32 | win<br>(amd64) |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | CPython 3.10 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -8,5 +9,87 @@
 | PyPy 3.8 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | PyPy 3.9 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+<details><summary>Matrix build log</summary><p>
+Input lines:
+cp38-manylinux_x86_64|CPython 3.8|manylinux<br>(x86_64)|0
+cp39-manylinux_x86_64|CPython 3.9|manylinux<br>(x86_64)|0
+cp310-manylinux_x86_64|CPython 3.10|manylinux<br>(x86_64)|0
+cp311-manylinux_x86_64|CPython 3.11|manylinux<br>(x86_64)|0
+cp38-manylinux_i686|CPython 3.8|manylinux<br>(i686)|0
+cp39-manylinux_i686|CPython 3.9|manylinux<br>(i686)|0
+cp310-manylinux_i686|CPython 3.10|manylinux<br>(i686)|0
+cp311-manylinux_i686|CPython 3.11|manylinux<br>(i686)|0
+pp38-manylinux_x86_64|PyPy 3.8|manylinux<br>(x86_64)|0
+pp39-manylinux_x86_64|PyPy 3.9|manylinux<br>(x86_64)|0
+pp38-manylinux_i686|PyPy 3.8|manylinux<br>(i686)|0
+pp39-manylinux_i686|PyPy 3.9|manylinux<br>(i686)|0
+cp38-musllinux_x86_64|CPython 3.8|musllinux<br>(x86_64)|0
+cp39-musllinux_x86_64|CPython 3.9|musllinux<br>(x86_64)|0
+cp310-musllinux_x86_64|CPython 3.10|musllinux<br>(x86_64)|0
+cp311-musllinux_x86_64|CPython 3.11|musllinux<br>(x86_64)|0
+cp38-musllinux_i686|CPython 3.8|musllinux<br>(i686)|0
+cp39-musllinux_i686|CPython 3.9|musllinux<br>(i686)|0
+cp310-musllinux_i686|CPython 3.10|musllinux<br>(i686)|0
+cp311-musllinux_i686|CPython 3.11|musllinux<br>(i686)|0
+cp38-macosx_x86_64|CPython 3.8|macosx<br>(x86_64)|0
+cp39-macosx_x86_64|CPython 3.9|macosx<br>(x86_64)|0
+cp310-macosx_x86_64|CPython 3.10|macosx<br>(x86_64)|0
+cp311-macosx_x86_64|CPython 3.11|macosx<br>(x86_64)|0
+pp38-macosx_x86_64|PyPy 3.8|macosx<br>(x86_64)|0
+pp39-macosx_x86_64|PyPy 3.9|macosx<br>(x86_64)|0
+cp38-win32|CPython 3.8|win32|0
+cp38-win_amd64|CPython 3.8|win<br>(amd64)|0
+cp39-win32|CPython 3.9|win32|0
+cp39-win_amd64|CPython 3.9|win<br>(amd64)|0
+cp310-win32|CPython 3.10|win32|0
+cp310-win_amd64|CPython 3.10|win<br>(amd64)|0
+cp311-win32|CPython 3.11|win32|0
+cp311-win_amd64|CPython 3.11|win<br>(amd64)|0
+pp38-win_amd64|PyPy 3.8|win<br>(amd64)|0
+pp39-win_amd64|PyPy 3.9|win<br>(amd64)|0
+Processed as:
+d[CPython 3.8][manylinux<br>(x86_64)] = 0; r[CPython 3.8] = 1; c[manylinux<br>(x86_64)] = 1; b[CPython 3.8][manylinux<br>(x86_64)] = cp38-manylinux_x86_64d[CPython 3.9][manylinux<br>(x86_64)] = 0; r[CPython 3.9] = 1; c[manylinux<br>(x86_64)] = 1; b[CPython 3.9][manylinux<br>(x86_64)] = cp39-manylinux_x86_64d[CPython 3.10][manylinux<br>(x86_64)] = 0; r[CPython 3.10] = 1; c[manylinux<br>(x86_64)] = 1; b[CPython 3.10][manylinux<br>(x86_64)] = cp310-manylinux_x86_64d[CPython 3.11][manylinux<br>(x86_64)] = 0; r[CPython 3.11] = 1; c[manylinux<br>(x86_64)] = 1; b[CPython 3.11][manylinux<br>(x86_64)] = cp311-manylinux_x86_64d[CPython 3.8][manylinux<br>(i686)] = 0; r[CPython 3.8] = 1; c[manylinux<br>(i686)] = 1; b[CPython 3.8][manylinux<br>(i686)] = cp38-manylinux_i686d[CPython 3.9][manylinux<br>(i686)] = 0; r[CPython 3.9] = 1; c[manylinux<br>(i686)] = 1; b[CPython 3.9][manylinux<br>(i686)] = cp39-manylinux_i686d[CPython 3.10][manylinux<br>(i686)] = 0; r[CPython 3.10] = 1; c[manylinux<br>(i686)] = 1; b[CPython 3.10][manylinux<br>(i686)] = cp310-manylinux_i686d[CPython 3.11][manylinux<br>(i686)] = 0; r[CPython 3.11] = 1; c[manylinux<br>(i686)] = 1; b[CPython 3.11][manylinux<br>(i686)] = cp311-manylinux_i686d[PyPy 3.8][manylinux<br>(x86_64)] = 0; r[PyPy 3.8] = 1; c[manylinux<br>(x86_64)] = 1; b[PyPy 3.8][manylinux<br>(x86_64)] = pp38-manylinux_x86_64d[PyPy 3.9][manylinux<br>(x86_64)] = 0; r[PyPy 3.9] = 1; c[manylinux<br>(x86_64)] = 1; b[PyPy 3.9][manylinux<br>(x86_64)] = pp39-manylinux_x86_64d[PyPy 3.8][manylinux<br>(i686)] = 0; r[PyPy 3.8] = 1; c[manylinux<br>(i686)] = 1; b[PyPy 3.8][manylinux<br>(i686)] = pp38-manylinux_i686d[PyPy 3.9][manylinux<br>(i686)] = 0; r[PyPy 3.9] = 1; c[manylinux<br>(i686)] = 1; b[PyPy 3.9][manylinux<br>(i686)] = pp39-manylinux_i686d[CPython 3.8][musllinux<br>(x86_64)] = 0; r[CPython 3.8] = 1; c[musllinux<br>(x86_64)] = 1; b[CPython 3.8][musllinux<br>(x86_64)] = cp38-musllinux_x86_64d[CPython 3.9][musllinux<br>(x86_64)] = 0; r[CPython 3.9] = 1; c[musllinux<br>(x86_64)] = 1; b[CPython 3.9][musllinux<br>(x86_64)] = cp39-musllinux_x86_64d[CPython 3.10][musllinux<br>(x86_64)] = 0; r[CPython 3.10] = 1; c[musllinux<br>(x86_64)] = 1; b[CPython 3.10][musllinux<br>(x86_64)] = cp310-musllinux_x86_64d[CPython 3.11][musllinux<br>(x86_64)] = 0; r[CPython 3.11] = 1; c[musllinux<br>(x86_64)] = 1; b[CPython 3.11][musllinux<br>(x86_64)] = cp311-musllinux_x86_64d[CPython 3.8][musllinux<br>(i686)] = 0; r[CPython 3.8] = 1; c[musllinux<br>(i686)] = 1; b[CPython 3.8][musllinux<br>(i686)] = cp38-musllinux_i686d[CPython 3.9][musllinux<br>(i686)] = 0; r[CPython 3.9] = 1; c[musllinux<br>(i686)] = 1; b[CPython 3.9][musllinux<br>(i686)] = cp39-musllinux_i686d[CPython 3.10][musllinux<br>(i686)] = 0; r[CPython 3.10] = 1; c[musllinux<br>(i686)] = 1; b[CPython 3.10][musllinux<br>(i686)] = cp310-musllinux_i686d[CPython 3.11][musllinux<br>(i686)] = 0; r[CPython 3.11] = 1; c[musllinux<br>(i686)] = 1; b[CPython 3.11][musllinux<br>(i686)] = cp311-musllinux_i686d[CPython 3.8][macosx<br>(x86_64)] = 0; r[CPython 3.8] = 1; c[macosx<br>(x86_64)] = 1; b[CPython 3.8][macosx<br>(x86_64)] = cp38-macosx_x86_64d[CPython 3.9][macosx<br>(x86_64)] = 0; r[CPython 3.9] = 1; c[macosx<br>(x86_64)] = 1; b[CPython 3.9][macosx<br>(x86_64)] = cp39-macosx_x86_64d[CPython 3.10][macosx<br>(x86_64)] = 0; r[CPython 3.10] = 1; c[macosx<br>(x86_64)] = 1; b[CPython 3.10][macosx<br>(x86_64)] = cp310-macosx_x86_64d[CPython 3.11][macosx<br>(x86_64)] = 0; r[CPython 3.11] = 1; c[macosx<br>(x86_64)] = 1; b[CPython 3.11][macosx<br>(x86_64)] = cp311-macosx_x86_64d[PyPy 3.8][macosx<br>(x86_64)] = 0; r[PyPy 3.8] = 1; c[macosx<br>(x86_64)] = 1; b[PyPy 3.8][macosx<br>(x86_64)] = pp38-macosx_x86_64d[PyPy 3.9][macosx<br>(x86_64)] = 0; r[PyPy 3.9] = 1; c[macosx<br>(x86_64)] = 1; b[PyPy 3.9][macosx<br>(x86_64)] = pp39-macosx_x86_64d[CPython 3.8][win32] = 0; r[CPython 3.8] = 1; c[win32] = 1; b[CPython 3.8][win32] = cp38-win32d[CPython 3.8][win<br>(amd64)] = 0; r[CPython 3.8] = 1; c[win<br>(amd64)] = 1; b[CPython 3.8][win<br>(amd64)] = cp38-win_amd64d[CPython 3.9][win32] = 0; r[CPython 3.9] = 1; c[win32] = 1; b[CPython 3.9][win32] = cp39-win32d[CPython 3.9][win<br>(amd64)] = 0; r[CPython 3.9] = 1; c[win<br>(amd64)] = 1; b[CPython 3.9][win<br>(amd64)] = cp39-win_amd64d[CPython 3.10][win32] = 0; r[CPython 3.10] = 1; c[win32] = 1; b[CPython 3.10][win32] = cp310-win32d[CPython 3.10][win<br>(amd64)] = 0; r[CPython 3.10] = 1; c[win<br>(amd64)] = 1; b[CPython 3.10][win<br>(amd64)] = cp310-win_amd64d[CPython 3.11][win32] = 0; r[CPython 3.11] = 1; c[win32] = 1; b[CPython 3.11][win32] = cp311-win32d[CPython 3.11][win<br>(amd64)] = 0; r[CPython 3.11] = 1; c[win<br>(amd64)] = 1; b[CPython 3.11][win<br>(amd64)] = cp311-win_amd64d[PyPy 3.8][win<br>(amd64)] = 0; r[PyPy 3.8] = 1; c[win<br>(amd64)] = 1; b[PyPy 3.8][win<br>(amd64)] = pp38-win_amd64d[PyPy 3.9][win<br>(amd64)] = 0; r[PyPy 3.9] = 1; c[win<br>(amd64)] = 1; b[PyPy 3.9][win<br>(amd64)] = pp39-win_amd64CPython 3.10 macosx<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.10 manylinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.10 manylinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.10 musllinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.10 musllinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.10 win32 0 :heavy_check_mark:
+CPython 3.10 win<br>(amd64) 0 :heavy_check_mark:
+CPython 3.11 macosx<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.11 manylinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.11 manylinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.11 musllinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.11 musllinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.11 win32 0 :heavy_check_mark:
+CPython 3.11 win<br>(amd64) 0 :heavy_check_mark:
+CPython 3.8 macosx<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.8 manylinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.8 manylinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.8 musllinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.8 musllinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.8 win32 0 :heavy_check_mark:
+CPython 3.8 win<br>(amd64) 0 :heavy_check_mark:
+CPython 3.9 macosx<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.9 manylinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.9 manylinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.9 musllinux<br>(i686) 0 :heavy_check_mark:
+CPython 3.9 musllinux<br>(x86_64) 0 :heavy_check_mark:
+CPython 3.9 win32 0 :heavy_check_mark:
+CPython 3.9 win<br>(amd64) 0 :heavy_check_mark:
+PyPy 3.8 macosx<br>(x86_64) 0 :heavy_check_mark:
+PyPy 3.8 manylinux<br>(i686) 0 :heavy_check_mark:
+PyPy 3.8 manylinux<br>(x86_64) 0 :heavy_check_mark:
+PyPy 3.8 musllinux<br>(i686)  :heavy_check_mark:
+PyPy 3.8 musllinux<br>(x86_64)  :heavy_check_mark:
+PyPy 3.8 win32  :heavy_check_mark:
+PyPy 3.8 win<br>(amd64) 0 :heavy_check_mark:
+PyPy 3.9 macosx<br>(x86_64) 0 :heavy_check_mark:
+PyPy 3.9 manylinux<br>(i686) 0 :heavy_check_mark:
+PyPy 3.9 manylinux<br>(x86_64) 0 :heavy_check_mark:
+PyPy 3.9 musllinux<br>(i686)  :heavy_check_mark:
+PyPy 3.9 musllinux<br>(x86_64)  :heavy_check_mark:
+PyPy 3.9 win32  :heavy_check_mark:
+PyPy 3.9 win<br>(amd64) 0 :heavy_check_mark:
+</p></details>
 Successfully built 100% of wheels
 
