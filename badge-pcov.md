@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"","message":"99%","labelColor":"555","color":"hsl(59, 100%, 25%)","namedLogo":"python"}
+{"schemaVersion":1,"label":"","message":"","labelColor":"555","color":"hsl(, 100%, 25%)","namedLogo":"c++"}

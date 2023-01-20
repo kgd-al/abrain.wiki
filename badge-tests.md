@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"tests","message":"passing","color":"hsl(120, 100%, 25%)"}
+{"schemaVersion":1,"label":"tests","message":"","color":"hsl(, 100%, 25%)"}
