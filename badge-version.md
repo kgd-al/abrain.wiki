@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"","message":"","color":"hsl(240, 100%, %)"}
+{"schemaVersion":1,"label":"final","message":"1.0rc","color":"hsl(240, 100%, %)"}
