@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"manylinux","message":"12","color":"success"}
+{"schemaVersion":1,"label":"manylinux","message":"0/12","color":"critical"}
