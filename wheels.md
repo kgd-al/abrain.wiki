@@ -1,5 +1,5 @@
 # Build summary
-Generated on Fri Feb 17 07:42:26 UTC 2023
+Generated on Wed Feb 22 06:47:51 UTC 2023
 | | macosx<br>(x86_64) | manylinux<br>(i686) | manylinux<br>(x86_64) | musllinux<br>(i686) | musllinux<br>(x86_64) | win32 | win<br>(amd64) |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | CPython 3.10 | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-macosx_x86_64) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-manylinux_i686) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-manylinux_x86_64) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-musllinux_i686) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-musllinux_x86_64) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-win32) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-win_amd64) |
@@ -139,7 +139,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.48s ===============================
+=============================== 1 error in 0.49s ===============================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### cp310-manylinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -147,7 +147,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.36s ===============================
+=============================== 1 error in 0.34s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-manylinux_x86_64
 collected 1392 items / 1 error
@@ -162,7 +162,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.43s ===============================
+=============================== 1 error in 0.45s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-musllinux_x86_64
 collected 1392 items / 1 error
@@ -185,7 +185,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.58s ===============================
+============================== 1 error in 0.61s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp310-win_amd64
@@ -204,7 +204,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.39s ===============================
+============================== 1 error in 0.42s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp311-macosx_x86_64
@@ -212,7 +212,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.47s ===============================
+=============================== 1 error in 0.49s ===============================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### cp311-manylinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -227,7 +227,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.34s ===============================
+=============================== 1 error in 0.29s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-musllinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -235,14 +235,14 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.48s ===============================
+=============================== 1 error in 0.51s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-musllinux_x86_64
 collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.29s ===============================
+=============================== 1 error in 0.42s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-win32
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\../misc/point.hpp(67,26): warning C4244: '=': conversion from 'float' to '_Ty', possible loss of data [D:\a\abrain\abrain\build\temp.win32-cpython-311\Release\abrain._cpp\_cpp.vcxproj]
@@ -258,7 +258,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.66s ===============================
+============================== 1 error in 0.56s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp311-win_amd64
@@ -277,7 +277,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.38s ===============================
+============================== 1 error in 0.49s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp38-macosx_x86_64
@@ -285,7 +285,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.70s ===============================
+=============================== 1 error in 0.62s ===============================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### cp38-manylinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -293,14 +293,14 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.38s ===============================
+=============================== 1 error in 0.37s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-manylinux_x86_64
 collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.35s ===============================
+=============================== 1 error in 0.34s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-musllinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -308,14 +308,14 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.48s ===============================
+=============================== 1 error in 0.47s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-musllinux_x86_64
 collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.39s ===============================
+=============================== 1 error in 0.36s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-win32
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\../misc/point.hpp(67,26): warning C4244: '=': conversion from 'float' to '_Ty', possible loss of data [D:\a\abrain\abrain\build\temp.win32-cpython-38\Release\abrain._cpp\_cpp.vcxproj]
@@ -331,7 +331,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.78s ===============================
+============================== 1 error in 0.59s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp38-win_amd64
@@ -350,7 +350,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.55s ===============================
+============================== 1 error in 0.41s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp39-macosx_x86_64
@@ -358,7 +358,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.56s ===============================
+=============================== 1 error in 0.59s ===============================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### cp39-manylinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -366,14 +366,14 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.36s ===============================
+=============================== 1 error in 0.43s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp39-manylinux_x86_64
 collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.32s ===============================
+=============================== 1 error in 0.33s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp39-musllinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -381,7 +381,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.45s ===============================
+=============================== 1 error in 0.43s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp39-musllinux_x86_64
 collected 1392 items / 1 error
@@ -404,7 +404,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.63s ===============================
+============================== 1 error in 0.50s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp39-win_amd64
@@ -423,7 +423,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 0.45s ===============================
+============================== 1 error in 0.39s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### pp38-macosx_x86_64
@@ -431,7 +431,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 2.24s ===============================
+=============================== 1 error in 2.49s ===============================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### pp38-manylinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -439,14 +439,14 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 1.87s ===============================
+=============================== 1 error in 2.36s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp38-manylinux_x86_64
 collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 1.29s ===============================
+=============================== 1 error in 1.31s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp38-win_amd64
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\../misc/point.hpp(67,26): warning C4244: '=': conversion from 'float' to '_Ty', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy38\Release\abrain._cpp\_cpp.vcxproj]
@@ -464,7 +464,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 2.66s ===============================
+============================== 1 error in 1.74s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### pp39-macosx_x86_64
@@ -472,7 +472,7 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 2.68s ===============================
+=============================== 1 error in 2.27s ===============================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### pp39-manylinux_i686
 WARNING: The requested image's platform (linux/386) does not match the detected host platform (linux/amd64) and no specific platform was requested
@@ -480,14 +480,14 @@ collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 1.53s ===============================
+=============================== 1 error in 1.54s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp39-manylinux_x86_64
 collected 1392 items / 1 error
 ___________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR ../../../project/tests/test_evolution.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 1.26s ===============================
+=============================== 1 error in 2.09s ===============================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp39-win_amd64
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\../misc/point.hpp(67,26): warning C4244: '=': conversion from 'float' to '_Ty', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy39\Release\abrain._cpp\_cpp.vcxproj]
@@ -505,7 +505,7 @@ collected 1392 items / 1 error
 __________________ ERROR collecting tests/test_evolution.py ___________________
 ERROR D:\a\abrain\abrain\tests\test_evolution.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-============================== 1 error in 2.41s ===============================
+============================== 1 error in 1.74s ===============================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 
