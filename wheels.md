@@ -1,5 +1,5 @@
 # Build summary
-Generated on Fri Apr 14 09:10:51 UTC 2023
+Generated on Fri Apr 14 09:23:05 UTC 2023
 | | win<br>(amd64) |
 | --- | :---: |
 | CPython 3.10 | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-win_amd64) |
@@ -32,7 +32,7 @@ Successfully built 0% of wheels
 Attempt to use original download file name failed for 'C:\ProgramData\chocolatey\lib\Graphviz\tools\graphviz-8.0.2 (64-bit) EXE installer.exe'.
 FAILED D:\a\abrain\abrain\tests\test_ann.py::test_empty_perceptrons[m_10-s_0] - assert 5 == 0
 FAILED D:\a\abrain\abrain\tests\test_ann.py::test_empty_perceptrons[m_10-s_1] - assert 4 == 0
-=============== 2 failed, 126 skipped, 1586 deselected in 1.08s ===============
+=============== 2 failed, 126 skipped, 1586 deselected in 1.00s ===============
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution -k test_empty_perceptrons -s
  failed with code 1. None
 
