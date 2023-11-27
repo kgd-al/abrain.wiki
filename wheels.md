@@ -1,5 +1,5 @@
 # Build summary
-Generated on Tue Nov 21 15:04:47 UTC 2023
+Generated on Mon Nov 27 15:40:29 UTC 2023
 | | macosx<br>(x86_64) | manylinux<br>(i686) | manylinux<br>(x86_64) | musllinux<br>(i686) | musllinux<br>(x86_64) | win32 | win<br>(amd64) |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | CPython 3.10 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -138,7 +138,7 @@ Successfully built 77% of wheels
 ### Details:
 #### cp38-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/3s/vfzpb5r51gs6y328rmlgzm7c0000gn/T/pip-build-env-3tm4_vad/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /private/var/folders/3s/vfzpb5r51gs6y328rmlgzm7c0000gn/T/pip-build-env-t6bux_2z/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -153,7 +153,7 @@ ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_geno
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### cp38-manylinux_i686
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-lbb9cmbx/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /tmp/pip-build-env-vd9phk5b/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -168,7 +168,7 @@ ERROR ../../../project/tests/test_genome.py - KeyError: 'abrain'
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-manylinux_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-kkula7dt/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /tmp/pip-build-env-7ipp3ldk/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -183,7 +183,7 @@ ERROR ../../../project/tests/test_genome.py - KeyError: 'abrain'
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-musllinux_i686
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-x3ef4lz5/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /tmp/pip-build-env-_py1pdw8/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -198,7 +198,7 @@ ERROR ../../../project/tests/test_genome.py - KeyError: 'abrain'
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-musllinux_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-zt2frrj4/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /tmp/pip-build-env-_orp0nb9/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -213,7 +213,7 @@ ERROR ../../../project/tests/test_genome.py - KeyError: 'abrain'
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp38-win32
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-57jl174y/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-dww56qma/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\eshn.cpp(121,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data [D:\a\abrain\abrain\build\temp.win32-cpython-38\Release\abrain._cpp\_cpp.vcxproj]
@@ -232,7 +232,7 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### cp38-win_amd64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-ygsw924e/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-shdp5wwu/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\eshn.cpp(121,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-cpython-38\Release\abrain._cpp\_cpp.vcxproj]
@@ -251,7 +251,7 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. None
 #### pp38-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/3s/vfzpb5r51gs6y328rmlgzm7c0000gn/T/pip-build-env-1ydl_qdq/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /private/var/folders/24/8k48jl6d249_n_qfxwsl6xvm0000gn/T/pip-build-env-b94591i1/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -266,7 +266,7 @@ ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_geno
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. None
 #### pp38-manylinux_i686
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-djewshgj/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /tmp/pip-build-env-9_h61g3d/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -281,7 +281,7 @@ ERROR ../../../project/tests/test_genome.py - KeyError: 'abrain'
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp38-manylinux_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-affzl6bd/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at /tmp/pip-build-env-2qfw8k0t/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
 ______________________ ERROR collecting tests/test_ann.py ______________________
@@ -296,7 +296,7 @@ ERROR ../../../project/tests/test_genome.py - KeyError: 'abrain'
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp38-win_amd64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-sjys5y94/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-e5cgvu1i/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:98 (find_package):
     the cmake_policy command to set the policy and suppress this warning.
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\eshn.cpp(121,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy38\Release\abrain._cpp\_cpp.vcxproj]
