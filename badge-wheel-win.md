@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"windows","message":"13","color":"success"}
+{"schemaVersion":1,"label":"windows","message":"0/13","color":"critical"}
