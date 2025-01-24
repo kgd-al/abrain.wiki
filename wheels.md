@@ -1,5 +1,5 @@
 # Build summary
-Generated on Thu Jan 23 06:56:36 UTC 2025
+Generated on Fri Jan 24 06:07:19 UTC 2025
 | | macosx<br>(arm64) | macosx<br>(x86_64) | manylinux<br>(i686) | manylinux<br>(x86_64) | musllinux<br>(i686) | musllinux<br>(x86_64) | win32 | win<br>(amd64) |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | CPython 3.10 | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-macosx_arm64) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-macosx_x86_64) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-manylinux_i686) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-manylinux_x86_64) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-musllinux_i686) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-musllinux_x86_64) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-win32) | [:x:](https://github.com/kgd-al/abrain/wiki/wheels/##cp310-win_amd64) |
@@ -152,6 +152,7 @@ Successfully built 0% of wheels
 ## Unsuccessful builds:
 |     | Build | Error |
 | :-: | :---- | ----- |
+| :x: | [cp313-win32](https://github.com/kgd-al/abrain/wiki/wheels/#cp313-win32) |  Error downloading 'Graphviz.12.2.1 : chocolatey-core.extension [1.3.5, )' from 'https://community.chocolatey.org/api/v2/package/Graphviz/12.2.1'.Command choco install graphviz --no-progress failed with code 1.  |
 | :x: | [cp310-macosx_arm64](https://github.com/kgd-al/abrain/wiki/wheels/#cp310-macosx_arm64) | Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2.  |
 | :x: | [cp310-macosx_x86_64](https://github.com/kgd-al/abrain/wiki/wheels/#cp310-macosx_x86_64) | Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2.  |
 | :x: | [cp311-macosx_arm64](https://github.com/kgd-al/abrain/wiki/wheels/#cp311-macosx_arm64) | Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2.  |
@@ -202,7 +203,6 @@ Successfully built 0% of wheels
 | :x: | [cp311-win_amd64](https://github.com/kgd-al/abrain/wiki/wheels/#cp311-win_amd64) | Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution failed with code 2.  |
 | :x: | [cp312-win32](https://github.com/kgd-al/abrain/wiki/wheels/#cp312-win32) | Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution failed with code 2.  |
 | :x: | [cp312-win_amd64](https://github.com/kgd-al/abrain/wiki/wheels/#cp312-win_amd64) | Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution failed with code 2.  |
-| :x: | [cp313-win32](https://github.com/kgd-al/abrain/wiki/wheels/#cp313-win32) | Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution failed with code 2.  |
 | :x: | [cp313-win_amd64](https://github.com/kgd-al/abrain/wiki/wheels/#cp313-win_amd64) | Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution failed with code 2.  |
 | :x: | [pp310-win_amd64](https://github.com/kgd-al/abrain/wiki/wheels/#pp310-win_amd64) | Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution failed with code 2.  |
 | :x: | [cp38-win32](https://github.com/kgd-al/abrain/wiki/wheels/#cp38-win32) | Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution failed with code 4.  |
@@ -215,54 +215,54 @@ Successfully built 0% of wheels
 ### Details:
 #### cp310-macosx_arm64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-ecxlqyh2/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-k3s2aqnr/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 0.59s =======================
+====================== 9810 deselected, 1 error in 0.56s =======================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-m01lecx3/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-3lagvhc4/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 2.01s =======================
+====================== 9810 deselected, 1 error in 1.76s =======================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-zvoa99nw/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-9afmmcrz/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.17s =======================
+====================== 9810 deselected, 1 error in 1.19s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-ssyievmw/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-cohodu_o/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.24s =======================
+====================== 9810 deselected, 1 error in 1.22s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-musllinux_i686
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-395kgmtv/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-bxus3kd5/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 21 LTRANS jobs
@@ -270,12 +270,12 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.47s =======================
+====================== 9810 deselected, 1 error in 1.46s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-musllinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-fx_ja9sk/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-14wplde_/overlay/lib/python3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 21 LTRANS jobs
@@ -283,12 +283,12 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.32s =======================
+====================== 9810 deselected, 1 error in 1.22s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp310-win32
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-q0wymcm6/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-byzs186i/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(26,10): warning C4661: 'void kgd::eshn::phenotype::ANN_t<2>::Neuron::assertEqual(const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,bool)': no suitable definition provided for explicit template instantiation request [D:\a\abrain\abrain\build\temp.win32-cpython-310\Release\abrain._cpp\_cpp.vcxproj]
@@ -326,13 +326,13 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py _____________________
 ERROR D:\a\abrain\abrain\tests\test_neat.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.78s ======================
+====================== 9810 deselected, 1 error in 1.77s ======================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### cp310-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-4il6qmn8/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-yoitg5dm/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-cpython-310\Release\abrain._cpp\_cpp.vcxproj]
@@ -379,54 +379,54 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### cp311-macosx_arm64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-7ocluyh4/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-9r9bb3ha/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 0.46s =======================
+====================== 9810 deselected, 1 error in 0.48s =======================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-69d8cyqo/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-erk0qhjz/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.52s =======================
+====================== 9810 deselected, 1 error in 1.24s =======================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-iu_8vc25/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-pu50txv4/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 0.93s =======================
+====================== 9810 deselected, 1 error in 0.98s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-tn5whts3/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-_eho4_qp/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 0.93s =======================
+====================== 9810 deselected, 1 error in 0.98s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-musllinux_i686
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-lpll2pno/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-4pwvof3b/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 21 LTRANS jobs
@@ -439,7 +439,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
 #### cp311-musllinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-harnbvyc/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-g0muhsbq/overlay/lib/python3.11/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 21 LTRANS jobs
@@ -447,12 +447,12 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.02s =======================
+====================== 9810 deselected, 1 error in 0.96s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp311-win32
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-9lhbn_34/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-sfzq1myq/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(26,10): warning C4661: 'void kgd::eshn::phenotype::ANN_t<2>::Neuron::assertEqual(const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,bool)': no suitable definition provided for explicit template instantiation request [D:\a\abrain\abrain\build\temp.win32-cpython-311\Release\abrain._cpp\_cpp.vcxproj]
@@ -490,13 +490,13 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py _____________________
 ERROR D:\a\abrain\abrain\tests\test_neat.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.53s ======================
+====================== 9810 deselected, 1 error in 1.50s ======================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### cp311-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-u7wtcj99/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-7rfkaw10/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-cpython-311\Release\abrain._cpp\_cpp.vcxproj]
@@ -538,12 +538,12 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py _____________________
 ERROR D:\a\abrain\abrain\tests\test_neat.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.16s ======================
+====================== 9810 deselected, 1 error in 1.17s ======================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### cp312-macosx_arm64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-nwcdfi_3/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-u7_kcl5v/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
@@ -554,19 +554,19 @@ ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp312-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-lyv1_mw5/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-sqr4f7qu/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.56s =======================
+====================== 9810 deselected, 1 error in 1.55s =======================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp312-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-ku4hhzpp/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-gp8cjn8n/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
@@ -578,7 +578,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
 #### cp312-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-71bwm9t1/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-wv90g9g2/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
@@ -590,7 +590,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
 #### cp312-musllinux_i686
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-3js7pzs7/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-54873vfa/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
@@ -598,12 +598,12 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.15s =======================
+====================== 9810 deselected, 1 error in 1.21s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp312-musllinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-2n4wkfyr/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-9asz8tik/overlay/lib/python3.12/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
@@ -611,12 +611,12 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 0.98s =======================
+====================== 9810 deselected, 1 error in 1.00s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp312-win32
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-zo9c9sn5/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-djl5kws7/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(26,10): warning C4661: 'void kgd::eshn::phenotype::ANN_t<2>::Neuron::assertEqual(const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,bool)': no suitable definition provided for explicit template instantiation request [D:\a\abrain\abrain\build\temp.win32-cpython-312\Release\abrain._cpp\_cpp.vcxproj]
@@ -654,13 +654,13 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py _____________________
 ERROR D:\a\abrain\abrain\tests\test_neat.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.77s ======================
+====================== 9810 deselected, 1 error in 1.56s ======================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### cp312-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-enuucr_c/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-qv_tskao/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-cpython-312\Release\abrain._cpp\_cpp.vcxproj]
@@ -702,12 +702,12 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py _____________________
 ERROR D:\a\abrain\abrain\tests\test_neat.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.21s ======================
+====================== 9810 deselected, 1 error in 1.23s ======================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### cp313-macosx_arm64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-5haz_aut/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-h9ia23xh/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
@@ -718,69 +718,69 @@ ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp313-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-otv4b9gi/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-_kmjp9k2/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.37s =======================
+====================== 9810 deselected, 1 error in 1.61s =======================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp313-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-seenm_26/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-alm8mflq/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
-collected 10985 items / 1 error / 9810 deselected / 1175 selected
-_____________________ ERROR collecting tests/test_neat.py ______________________
-ERROR ../../../project/tests/test_neat.py
-!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 0.91s =======================
-Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
-#### cp313-manylinux_x86_64
-Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
-  CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-r3aeehry/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
-    the cmake_policy command to set the policy and suppress this warning, or
-  This warning is for project developers.  Use -Wno-dev to suppress it.
-collected 10985 items / 1 error / 9810 deselected / 1175 selected
-_____________________ ERROR collecting tests/test_neat.py ______________________
-ERROR ../../../project/tests/test_neat.py
-!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 0.91s =======================
-Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
-#### cp313-musllinux_i686
-Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_i686:2024.11.16-1
-  CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-a05rbzy0/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
-    the cmake_policy command to set the policy and suppress this warning, or
-  This warning is for project developers.  Use -Wno-dev to suppress it.
-  lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
-collected 10985 items / 1 error / 9810 deselected / 1175 selected
-_____________________ ERROR collecting tests/test_neat.py ______________________
-ERROR ../../../project/tests/test_neat.py
-!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.16s =======================
-Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
-#### cp313-musllinux_x86_64
-Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_x86_64:2024.11.16-1
-  CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-keidur5q/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
-    the cmake_policy command to set the policy and suppress this warning, or
-  This warning is for project developers.  Use -Wno-dev to suppress it.
-  lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
 ====================== 9810 deselected, 1 error in 0.93s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
+#### cp313-manylinux_x86_64
+Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
+  CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  CMake Warning (dev) at /tmp/pip-build-env-rsnhfmdg/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+    the cmake_policy command to set the policy and suppress this warning, or
+  This warning is for project developers.  Use -Wno-dev to suppress it.
+collected 10985 items / 1 error / 9810 deselected / 1175 selected
+_____________________ ERROR collecting tests/test_neat.py ______________________
+ERROR ../../../project/tests/test_neat.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+====================== 9810 deselected, 1 error in 0.89s =======================
+Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
+#### cp313-musllinux_i686
+Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_i686:2024.11.16-1
+  CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  CMake Warning (dev) at /tmp/pip-build-env-5e_5d66g/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+    the cmake_policy command to set the policy and suppress this warning, or
+  This warning is for project developers.  Use -Wno-dev to suppress it.
+  lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
+collected 10985 items / 1 error / 9810 deselected / 1175 selected
+_____________________ ERROR collecting tests/test_neat.py ______________________
+ERROR ../../../project/tests/test_neat.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+====================== 9810 deselected, 1 error in 1.21s =======================
+Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
+#### cp313-musllinux_x86_64
+Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_x86_64:2024.11.16-1
+  CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  CMake Warning (dev) at /tmp/pip-build-env-is68g_x8/overlay/lib/python3.13/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+    the cmake_policy command to set the policy and suppress this warning, or
+  This warning is for project developers.  Use -Wno-dev to suppress it.
+  lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
+collected 10985 items / 1 error / 9810 deselected / 1175 selected
+_____________________ ERROR collecting tests/test_neat.py ______________________
+ERROR ../../../project/tests/test_neat.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+====================== 9810 deselected, 1 error in 0.95s =======================
+Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### cp313-win32
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-14qspaas/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-m3gm3maf/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(26,10): warning C4661: 'void kgd::eshn::phenotype::ANN_t<2>::Neuron::assertEqual(const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,bool)': no suitable definition provided for explicit template instantiation request [D:\a\abrain\abrain\build\temp.win32-cpython-313\Release\abrain._cpp\_cpp.vcxproj]
@@ -813,18 +813,23 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
   C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.42.34433\include\xutility(392,75): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win32-cpython-313\Release\abrain._cpp\_cpp.vcxproj]
   C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.42.34433\include\xutility(406,82): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win32-cpython-313\Release\abrain._cpp\_cpp.vcxproj]
   C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.42.34433\include\xutility(393,90): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win32-cpython-313\Release\abrain._cpp\_cpp.vcxproj]
-Attempt to use original download file name failed for 'C:\ProgramData\chocolatey\lib\Graphviz\tools\graphviz-12.2.1 (64-bit) EXE installer.exe'.
-collected 10985 items / 1 error / 9810 deselected / 1175 selected
-_____________________ ERROR collecting tests/test_neat.py _____________________
-ERROR D:\a\abrain\abrain\tests\test_neat.py
-!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.59s ======================
-Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
- failed with code 2. 
+[NuGet] Error downloading 'Graphviz.12.2.1 : chocolatey-core.extension [1.3.5, )' from 'https://community.chocolatey.org/api/v2/package/Graphviz/12.2.1'.
+[NuGet] Response status code does not indicate success: 500 (The underlying provider failed on Open.).
+[NuGet] Error downloading 'Graphviz.12.2.1 : chocolatey-core.extension [1.3.5, )' from 'https://community.chocolatey.org/api/v2/package/Graphviz/12.2.1'.
+[NuGet] Response status code does not indicate success: 500 (The underlying provider failed on Open.).
+Graphviz not installed. An error occurred during installation:
+ Error downloading 'Graphviz.12.2.1 : chocolatey-core.extension [1.3.5, )' from 'https://community.chocolatey.org/api/v2/package/Graphviz/12.2.1'.
+Graphviz package files install failed with exit code 1. Performing other installation steps.
+Graphviz not installed. An error occurred during installation:
+ Error downloading 'Graphviz.12.2.1 : chocolatey-core.extension [1.3.5, )' from 'https://community.chocolatey.org/api/v2/package/Graphviz/12.2.1'.
+Chocolatey installed 0/1 packages. 1 packages failed.
+ - Graphviz (exited 1) - Graphviz not installed. An error occurred during installation:
+ Error downloading 'Graphviz.12.2.1 : chocolatey-core.extension [1.3.5, )' from 'https://community.chocolatey.org/api/v2/package/Graphviz/12.2.1'.
+Command choco install graphviz --no-progress failed with code 1. 
 #### cp313-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-jc8hbwa9/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-fity5od7/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-cpython-313\Release\abrain._cpp\_cpp.vcxproj]
@@ -866,33 +871,33 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py _____________________
 ERROR D:\a\abrain\abrain\tests\test_neat.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 1.18s ======================
+====================== 9810 deselected, 1 error in 1.15s ======================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### cp38-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-1ngp5jb9/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-5w80t2n2/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### cp38-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-_y7yna_c/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-brnjh3_9/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### cp38-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-_4nygvfs/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-2b1sdrxo/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### cp38-musllinux_i686
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-qt3zo2wp/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-gglxbsf_/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
@@ -900,7 +905,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
 #### cp38-musllinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-nkm04gi3/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-ackbelr9/overlay/lib/python3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 20 LTRANS jobs
@@ -908,7 +913,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
 #### cp38-win32
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-ogxe6yfu/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-pilnmw92/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(26,10): warning C4661: 'void kgd::eshn::phenotype::ANN_t<2>::Neuron::assertEqual(const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,bool)': no suitable definition provided for explicit template instantiation request [D:\a\abrain\abrain\build\temp.win32-cpython-38\Release\abrain._cpp\_cpp.vcxproj]
@@ -947,7 +952,7 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
 #### cp38-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-bpnewiej/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-eym85gt0/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-cpython-38\Release\abrain._cpp\_cpp.vcxproj]
@@ -989,34 +994,34 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 4. 
 #### cp39-macosx_arm64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-ybvep8td/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/2s/h6hvv9ps03xgz_krkkstvq_r0000gn/T/pip-build-env-0zlnffyj/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### cp39-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-tnouv476/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-cjcwihxx/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### cp39-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-42p7x71o/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-hy6hhoev/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### cp39-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-ixvdq2kr/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-rruk4ya5/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### cp39-musllinux_i686
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-p6xl_shq/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-twr1m3ny/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 21 LTRANS jobs
@@ -1024,7 +1029,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
 #### cp39-musllinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/musllinux_1_2_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-z61h0i2y/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-6hzim2m7/overlay/lib/python3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   lto-wrapper: warning: using serial compilation of 21 LTRANS jobs
@@ -1032,7 +1037,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
 #### cp39-win32
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-5x852zuc/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-cz1nx67y/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(26,10): warning C4661: 'void kgd::eshn::phenotype::ANN_t<2>::Neuron::assertEqual(const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,const kgd::eshn::phenotype::ANN_t<2>::Neuron::Link &,bool)': no suitable definition provided for explicit template instantiation request [D:\a\abrain\abrain\build\temp.win32-cpython-39\Release\abrain._cpp\_cpp.vcxproj]
@@ -1071,7 +1076,7 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
 #### cp39-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-36mnlep3/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-0z1ufdxc/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-cpython-39\Release\abrain._cpp\_cpp.vcxproj]
@@ -1113,43 +1118,43 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 4. 
 #### pp310-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-yutovd37/overlay/lib/pypy3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-wflotrqo/overlay/lib/pypy3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../../../../../../../Users/runner/work/abrain/abrain/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 3.10s =======================
+====================== 9810 deselected, 1 error in 2.81s =======================
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp310-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-4z9uy9r1/overlay/lib/pypy3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-6hi4sm0i/overlay/lib/pypy3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 2.49s =======================
+====================== 9810 deselected, 1 error in 2.42s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp310-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-m0xlrqc7/overlay/lib/pypy3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-eav7os9v/overlay/lib/pypy3.10/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py ______________________
 ERROR ../../../project/tests/test_neat.py
 !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 2.10s =======================
+====================== 9810 deselected, 1 error in 2.08s =======================
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 2. 
 #### pp310-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-jog_uj8a/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-ssvjfft0/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy310\Release\abrain._cpp\_cpp.vcxproj]
@@ -1191,33 +1196,33 @@ collected 10985 items / 1 error / 9810 deselected / 1175 selected
 _____________________ ERROR collecting tests/test_neat.py _____________________
 ERROR D:\a\abrain\abrain\tests\test_neat.py
 !!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-====================== 9810 deselected, 1 error in 2.81s ======================
+====================== 9810 deselected, 1 error in 2.83s ======================
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 2. 
 #### pp38-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-30jvccyq/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-qdb3t_x7/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### pp38-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-8j9rguho/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-l8j5_9lq/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### pp38-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-963wx271/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-vm0hhrfu/overlay/lib/pypy3.8/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### pp38-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-z73gicbe/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-jznzcfy3/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy38\Release\abrain._cpp\_cpp.vcxproj]
@@ -1259,28 +1264,28 @@ Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 4. 
 #### pp39-macosx_x86_64
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-trazjoju/overlay/lib/pypy3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /private/var/folders/bq/77bm14_16vd4xfpb13_2w3q80000gn/T/pip-build-env-3a8hin1e/overlay/lib/pypy3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['/bin/sh', '-c', 'pytest /Users/runner/work/abrain/abrain/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### pp39-manylinux_i686
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_i686:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-_9idqzt9/overlay/lib/pypy3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-nsybx8fi/overlay/lib/pypy3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### pp39-manylinux_x86_64
 Error response from daemon: No such image: quay.io/pypa/manylinux2014_x86_64:2024.11.16-1
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at /tmp/pip-build-env-rt0xhlt9/overlay/lib/pypy3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at /tmp/pip-build-env-au4mmdmg/overlay/lib/pypy3.9/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
 Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n'] failed with code 4. 
 #### pp39-win_amd64
 ::warning::cibuildwheel 3 will require Python 3.11+, please upgrade the Python version used to run cibuildwheel. This does not affect the versions you can target when building wheels. See: https://cibuildwheel.pypa.io/en/stable/#what-does-it-do
   CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
-  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-s_b1jsgx/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
+  CMake Warning (dev) at C:/Users/runneradmin/AppData/Local/Temp/pip-build-env-nmhjfgpt/overlay/Lib/site-packages/pybind11/share/cmake/pybind11/FindPythonLibsNew.cmake:101 (message):
     the cmake_policy command to set the policy and suppress this warning, or
   This warning is for project developers.  Use -Wno-dev to suppress it.
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy39\Release\abrain._cpp\_cpp.vcxproj]
@@ -1317,6 +1322,7 @@ Command ['sh', '-c', 'pytest /project/tests -ra --small-scale --test-evolution\n
   C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.42.34433\include\xutility(393,90): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy39\Release\abrain._cpp\_cpp.vcxproj]
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(127,29): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy39\Release\abrain._cpp\_cpp.vcxproj]
   D:\a\abrain\abrain\src\abrain\_cpp\phenotype\ann.h(131,15): warning C4267: 'return': conversion from 'size_t' to 'unsigned int', possible loss of data [D:\a\abrain\abrain\build\temp.win-amd64-pypy39\Release\abrain._cpp\_cpp.vcxproj]
+[NuGet] Error downloading 'Graphviz.12.2.1 : chocolatey-core.extension [1.3.5, )' from 'https://community.chocolatey.org/api/v2/package/Graphviz/12.2.1'.
 Attempt to use original download file name failed for 'C:\ProgramData\chocolatey\lib\Graphviz\tools\graphviz-12.2.1 (64-bit) EXE installer.exe'.
 Command pytest D:\a\abrain\abrain/tests -ra --small-scale --test-evolution
  failed with code 4. 
